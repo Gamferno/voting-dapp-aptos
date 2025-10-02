@@ -1,0 +1,16 @@
+[package]
+name = "voting_app"
+version = "1.0.0"
+authors = []
+
+[addresses]
+voting_addr = "0xead19bafd918d77dd03aee53fa9f0c198a6f7c95a4635db00b20eb06cbea4a82"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "mainnet"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dev-dependencies]
